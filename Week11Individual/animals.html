@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Animal Entry</title>
+<link rel="stylesheet" href="https://cgi.luddy.indiana.edu/~dpierz/i308.css"></head>
+<body>
+<h1>Animal Entry</h1>
+
+<form action="animals.php" method='POST'>
+    <p>User name: <input type="text" name="username"></p>
+
+    <p>The animal you are most afraid of:</p>
+    <p>
+        <label><input type="radio" name="afraid" value="Spider"> Spider</label><br>
+        <label><input type="radio" name="afraid" value="Snake"> Snake</label><br>
+        <label><input type="radio" name="afraid" value="Shark"> Shark</label><br>
+        <label><input type="radio" name="afraid" value="Wolf"> Wolf</label>
+    </p>
+
+    <p>Your favorite animal:
+        <select name="favorite">
+            <option value="">-- choose one --</option>
+            <option value="Dog">Dog</option>
+            <option value="Cat">Cat</option>
+            <option value="Bunny">Bunny</option>
+            <option value="Hamster">Hamster</option>
+        </select>
+    </p>
+
+    <button type="submit">Proceed</button>
+</form>
+
+</body>
+</html>

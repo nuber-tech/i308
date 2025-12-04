@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Workers</title>
+<link rel="stylesheet" href="https://cgi.luddy.indiana.edu/~kmuehlha/i308.css"></head>
+<body>
+<h2>Working Shifts</h2><br>
+<form action="findworkers.php" method="POST">
+	<p>Order Date: <input type= "date" name= "form-date" required></p>
+	<p>Time of Order: <input type= "time" name= "form-time" required></p>
+	Role: <select name= "form-role">
+		<option value="hostess">hostess</option>
+		<option value="busser">busser</option>
+		<option value="prepchef">server</option>
+		<option value="bartender">bartender</option>
+		<option value="chef">cook</option>
+		</select>
+  <br><br>
+  	<button type="submit">Submit</button>
+</form>
+</body>
+</html>
